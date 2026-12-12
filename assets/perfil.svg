@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="348" viewBox="0 0 840 348">
+<defs><linearGradient id="a" x2="1" y2=".3"><stop stop-color="#101528"/><stop offset="1" stop-color="#162445"/></linearGradient><linearGradient id="b"><stop stop-color="#8b78ff"/><stop offset="1" stop-color="#4ff6dc"/></linearGradient></defs>
+<rect width="840" height="348" rx="22" fill="url(#a)"/>
+<path d="M410 89 C545 95 605 -94 840 58" fill="none" stroke="url(#b)" opacity=".65" stroke-width="1.4"/>
+<path d="M410 90 C545 86 605 -80 840 60" fill="none" stroke="url(#b)" opacity=".65" stroke-width="1.4"/>
+<path d="M410 91 C545 77 605 -66 840 62" fill="none" stroke="url(#b)" opacity=".65" stroke-width="1.4"/>
+<path d="M410 92 C545 68 605 -52 840 64" fill="none" stroke="url(#b)" opacity=".65" stroke-width="1.4"/>
+<path d="M410 93 C545 59 605 -38 840 66" fill="none" stroke="url(#b)" opacity=".65" stroke-width="1.4"/>
+<path d="M410 94 C545 50 605 -24 840 68" fill="none" stroke="url(#b)" opacity=".65" stroke-width="1.4"/>
+<path d="M410 95 C545 41 605 -10 840 70" fill="none" stroke="url(#b)" opacity=".65" stroke-width="1.4"/>
+<path d="M410 96 C545 32 605 4 840 72" fill="none" stroke="url(#b)" opacity=".65" stroke-width="1.4"/>
+<path d="M410 97 C545 23 605 18 840 74" fill="none" stroke="url(#b)" opacity=".65" stroke-width="1.4"/>
+<path d="M410 98 C545 14 605 32 840 76" fill="none" stroke="url(#b)" opacity=".65" stroke-width="1.4"/>
+<path d="M410 99 C545 5 605 46 840 78" fill="none" stroke="url(#b)" opacity=".65" stroke-width="1.4"/>
+<path d="M410 100 C545 -4 605 60 840 80" fill="none" stroke="url(#b)" opacity=".65" stroke-width="1.4"/>
+<path d="M410 101 C545 -13 605 74 840 82" fill="none" stroke="url(#b)" opacity=".65" stroke-width="1.4"/>
+<path d="M410 102 C545 -22 605 88 840 84" fill="none" stroke="url(#b)" opacity=".65" stroke-width="1.4"/>
+<path d="M410 103 C545 -31 605 102 840 86" fill="none" stroke="url(#b)" opacity=".65" stroke-width="1.4"/>
+<path d="M410 104 C545 -40 605 116 840 88" fill="none" stroke="url(#b)" opacity=".65" stroke-width="1.4"/>
+<path d="M410 105 C545 -49 605 130 840 90" fill="none" stroke="url(#b)" opacity=".65" stroke-width="1.4"/>
+<path d="M410 106 C545 -58 605 144 840 92" fill="none" stroke="url(#b)" opacity=".65" stroke-width="1.4"/>
+<path d="M410 107 C545 -67 605 158 840 94" fill="none" stroke="url(#b)" opacity=".65" stroke-width="1.4"/>
+<path d="M410 108 C545 -76 605 172 840 96" fill="none" stroke="url(#b)" opacity=".65" stroke-width="1.4"/>
+<path d="M410 109 C545 -85 605 186 840 98" fill="none" stroke="url(#b)" opacity=".65" stroke-width="1.4"/>
+<path d="M410 110 C545 -94 605 200 840 100" fill="none" stroke="url(#b)" opacity=".65" stroke-width="1.4"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#f6f9ff">
+<text x="34" y="58" font-size="34" font-weight="bold">Sergio Winkelstroter</text>
+<text x="36" y="92" font-size="18" fill="#65eed6">Full-stack Developer · Sysga</text>
+<path d="M34 126H806" stroke="#354363"/>
+<text x="137" y="237" font-size="36" font-weight="bold" text-anchor="middle">121</text>
+<text x="137" y="260" font-size="14" fill="#c7d1e9" text-anchor="middle">repositórios</text>
+<text x="270" y="168" font-size="17" font-weight="bold">Linguagem principal</text>
+<text x="804" y="168" font-size="14" fill="#c7d1e9" text-anchor="end">Públicos · dez/2026</text>
+<circle cx="137" cy="236" r="76" fill="none" stroke="#60abff" stroke-width="17" stroke-dasharray="182.48 500" stroke-dashoffset="0" transform="rotate(-90 137 236)"/>
+<text x="270" y="207" font-size="16">TypeScript</text><text x="522" y="207" font-size="16" text-anchor="end" fill="#60abff">47</text>
+<rect x="270" y="216" width="252" height="6" rx="3" fill="#34405d"/><rect x="270" y="216" width="252" height="6" rx="3" fill="#60abff"/>
+<circle cx="137" cy="236" r="76" fill="none" stroke="#ffdb69" stroke-width="17" stroke-dasharray="154.86 500" stroke-dashoffset="-185.4837844400453" transform="rotate(-90 137 236)"/>
+<text x="270" y="251" font-size="16">JavaScript</text><text x="522" y="251" font-size="16" text-anchor="end" fill="#ffdb69">40</text>
+<rect x="270" y="260" width="252" height="6" rx="3" fill="#34405d"/><rect x="270" y="260" width="214" height="6" rx="3" fill="#ffdb69"/>
+<circle cx="137" cy="236" r="76" fill="none" stroke="#ff916a" stroke-width="17" stroke-dasharray="40.41 500" stroke-dashoffset="-343.34232438902006" transform="rotate(-90 137 236)"/>
+<text x="270" y="295" font-size="16">Java</text><text x="522" y="295" font-size="16" text-anchor="end" fill="#ff916a">11</text>
+<rect x="270" y="304" width="252" height="6" rx="3" fill="#34405d"/><rect x="270" y="304" width="59" height="6" rx="3" fill="#ff916a"/>
+<circle cx="137" cy="236" r="76" fill="none" stroke="#ff78af" stroke-width="17" stroke-dasharray="36.46 500" stroke-dashoffset="-386.75342287498813" transform="rotate(-90 137 236)"/>
+<text x="550" y="207" font-size="16">HTML</text><text x="802" y="207" font-size="16" text-anchor="end" fill="#ff78af">10</text>
+<rect x="550" y="216" width="252" height="6" rx="3" fill="#34405d"/><rect x="550" y="216" width="54" height="6" rx="3" fill="#ff78af"/>
+<circle cx="137" cy="236" r="76" fill="none" stroke="#ac91ff" stroke-width="17" stroke-dasharray="36.46 500" stroke-dashoffset="-426.21805786223183" transform="rotate(-90 137 236)"/>
+<text x="550" y="251" font-size="16">CSS</text><text x="802" y="251" font-size="16" text-anchor="end" fill="#ac91ff">10</text>
+<rect x="550" y="260" width="252" height="6" rx="3" fill="#34405d"/><rect x="550" y="260" width="54" height="6" rx="3" fill="#ac91ff"/>
+<circle cx="137" cy="236" r="76" fill="none" stroke="#57edd2" stroke-width="17" stroke-dasharray="8.84 500" stroke-dashoffset="-465.68269284947553" transform="rotate(-90 137 236)"/>
+<text x="550" y="295" font-size="16">Outras</text><text x="802" y="295" font-size="16" text-anchor="end" fill="#57edd2">3</text>
+<rect x="550" y="304" width="252" height="6" rx="3" fill="#34405d"/><rect x="550" y="304" width="16" height="6" rx="3" fill="#57edd2"/>
+</g></svg>
